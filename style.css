@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  color: #222;
+  font-family: Arial, "Malgun Gothic", sans-serif;
+}
+
+.container {
+  width: 900px;
+  max-width: calc(100% - 32px);
+  margin: 40px auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.settings {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.settings label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+select,
+input {
+  width: 100%;
+  height: 42px;
+  padding: 8px 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+#makeTestButton {
+  flex: 1;
+}
+
+#printButton {
+  background: #374151;
+}
+
+#printButton:hover {
+  background: #111827;
+}
+
+.test-paper {
+  min-height: 500px;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+}
+
+.paper-title {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.paper-info {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid #222;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.word-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 40px;
+}
+
+.word-item {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: 18px;
+}
+
+.word-number {
+  width: 35px;
+}
+
+.answer-line {
+  flex: 1;
+  border-bottom: 1px solid #555;
+  margin-left: 12px;
+  height: 22px;
+}
+
+.empty-message {
+  color: #777;
+  text-align: center;
+  padding-top: 150px;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  h1,
+  .settings {
+    display: none;
+  }
+
+  .test-paper {
+    padding: 10mm;
+    border-radius: 0;
+  }
+
+  .word-list {
+    gap: 10px 35px;
+  }
+
+  .word-item {
+    font-size: 16px;
+  }
+}
